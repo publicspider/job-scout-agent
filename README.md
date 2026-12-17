@@ -11,3 +11,7 @@ A small CLI tool built with TypeScript and Node.js to search for job openings vi
 1. Install dependencies:
    ```bash
    npm install
+
+2. Copy `.env.example` to `.env` and fill in your API keys:
+   ```bash
+   cp .env.example .env
